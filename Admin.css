@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.full_container {
+    display: flex;
+}
+
+.inner_container {
+    width: 100%;
+    display: flex;
+}
+
+#sidebar {
+    width: 250px;
+    background: #2a3f54;
+    color: white;
+    transition: all 0.3s;
+    height: 100vh;
+    position: fixed;
+}
+
+.sidebar-header {
+    padding: 20px;
+    text-align: center;
+    background: #1e2a38;
+}
+
+.logo_section img {
+    width: 50px;
+    height: auto;
+}
+
+.sidebar_user_info {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #4a5a6a;
+}
+
+.user_img img {
+    width: 60px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.user_info h6 {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.online_animation {
+    width: 8px;
+    height: 8px;
+    background: green;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+.sidebar_blog_2 h4 {
+    padding: 15px;
+    font-size: 18px;
+    border-bottom: 1px solid #4a5a6a;
+}
+
+ul.components {
+    padding: 0;
+    list-style: none;
+}
+
+ul.components li {
+    padding: 10px;
+    transition: 0.3s;
+}
+
+ul.components li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+}
+
+ul.components li a:hover {
+    background: #1e2a38;
+    border-left: 5px solid #ffcc00;
+}
+
+.dropdown-toggle::after {
+    float: right;
+}
+
+ul.collapse {
+    background: #3a4d5f;
+}
+
+ul.collapse li a {
+    padding-left: 30px;
+}
+
+.active > a {
+    background: #1e2a38;
+    border-left: 5px solid #ffcc00;
+}
